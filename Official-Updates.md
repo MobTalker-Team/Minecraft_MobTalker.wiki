@@ -1,4 +1,24 @@
-# Official Changelog
+## Changelog - 1.4.4 to 1.5.2
+### SCMowns's MobTalker
+
+Version 1.4 [MC 1.5.2]
+* Support MC 1.5.2
+
+Version 1.3 [MC 1.4.7]
+* Support MC 1.4.7
+
+Version 1.2 [MC 1.4.6]
+* Added 10 new achievements.
+
+Version 1.1 [MC 1.4.6]
+* Fixed crafting bug
+
+Version 1.0 [MC 1.4.4/1.4.5]
+* Support MC 1.4.4/1.4.5
+
+## Changelog - 1.2.5 to 1.4.2
+### Flammarilva's MobTalker
+
 Version 11.0 [MC 1.4.2]
 * The mod comes with Open-Source version which can be found [here](http://github.com/fls81245/Minecraft_MobTalker).
 
